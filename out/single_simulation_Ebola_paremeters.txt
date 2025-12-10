@@ -1,0 +1,8 @@
+disease.__name__ = 'Ebola'
+pop_size = 1000
+quarantine_days = 6
+w.pops[1].quarantine_end_policy = <agent.ExtendIfPositive object at 0x166c2d590>
+w.pops[1].test_on_entry = True
+w.travel_prob = 0.01
+w.test_parameters = Test(sensitivity=0.9, specificity=1)
+outbreak_size = 20
